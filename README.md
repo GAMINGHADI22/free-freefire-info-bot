@@ -1,4 +1,4 @@
-#  Free Fire info Discord Bot
+9087637882#  Free Fire info Discord Bot
 
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
 
@@ -27,7 +27,7 @@ It returns profile data such as level, rank, guild info, credit score, social pr
 
 1. Clone this repository:
    ```sh
-   git clone https://github.com/paulafredo/free-freefire-info-bot
+   /git clone https://github.com/paulafredo/free-freefire-info-bot
    cd your-repo
    ```
 2. Create and activate a virtual environment:
@@ -50,7 +50,7 @@ It returns profile data such as level, rank, guild info, credit score, social pr
 
 5. Run the bot:
    ```sh
-   python app.py
+   /python app.py
    ```
 
 ## 📸 Demo
@@ -104,8 +104,11 @@ It returns profile data such as level, rank, guild info, credit score, social pr
 Check whether a Free Fire account is **banned** or **not**.
 
 - 📥 **Input:** a user ID (UID)
-
-
+- <user> king | ruokk
+- (UID) 9087637882
+- **input:**3087524220
+- GUILD GLORY
+- 4 player bot
 
 
 
@@ -113,7 +116,7 @@ Check whether a Free Fire account is **banned** or **not**.
 
 - Python
 - Discord.py
-- Flask
+- Flask.
 - dotenv
 
 ## License
